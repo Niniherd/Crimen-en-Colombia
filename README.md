@@ -1,4 +1,4 @@
-# Crimen-en-Colombia
+# Crime-in-Colombia
 Large volumes of crime reports are generated every year, making it difficult to identify trends without a data-driven approach.
 The goal is to transform raw crime data into actionable insights through data analysis, visualization, and predictive modeling.
 # Business Objectives
